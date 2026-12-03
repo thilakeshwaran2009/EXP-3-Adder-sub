@@ -127,6 +127,9 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 <img width="1920" height="1080" alt="EXP3 i" src="https://github.com/user-attachments/assets/57f5b3e3-8bf5-4187-8033-0d443b4b5adc" />
 
 
+<img width="1920" height="1080" alt="EXP3 ii" src="https://github.com/user-attachments/assets/16009676-1a21-4ab1-a9ea-6e268cc98e0e" />
+
+
 
 ### Viva-Voce Questions
 
